@@ -1,0 +1,42 @@
+{
+  "commit_message": "Daily feed refresh 2026-12-04",
+  "files": {
+    "pinterest-catalog.tsv": {
+      "parts": [
+        "parts/pinterest-catalog.tsv.part01",
+        "parts/pinterest-catalog.tsv.part02",
+        "parts/pinterest-catalog.tsv.part03",
+        "parts/pinterest-catalog.tsv.part04",
+        "parts/pinterest-catalog.tsv.part05",
+        "parts/pinterest-catalog.tsv.part06",
+        "parts/pinterest-catalog.tsv.part07",
+        "parts/pinterest-catalog.tsv.part08",
+        "parts/pinterest-catalog.tsv.part09",
+        "parts/pinterest-catalog.tsv.part10",
+        "parts/pinterest-catalog.tsv.part11",
+        "parts/pinterest-catalog.tsv.part12",
+        "parts/pinterest-catalog.tsv.part13"
+      ],
+      "sha256": "446d8bfca77e5082458c3f2d1c950e26a6a3d690b512d05345d2d3c2629e98ef",
+      "bytes": 859775
+    },
+    "pricerunner-feed.csv": {
+      "parts": [
+        "parts/pricerunner-feed.csv.part01",
+        "parts/pricerunner-feed.csv.part02",
+        "parts/pricerunner-feed.csv.part03",
+        "parts/pricerunner-feed.csv.part04",
+        "parts/pricerunner-feed.csv.part05",
+        "parts/pricerunner-feed.csv.part06",
+        "parts/pricerunner-feed.csv.part07",
+        "parts/pricerunner-feed.csv.part08",
+        "parts/pricerunner-feed.csv.part09",
+        "parts/pricerunner-feed.csv.part10",
+        "parts/pricerunner-feed.csv.part11",
+        "parts/pricerunner-feed.csv.part12"
+      ],
+      "sha256": "66fda78a80a07270695e09acf36ac8ca5ca03d1adbd2d2117897b8475c774c7b",
+      "bytes": 788984
+    }
+  }
+}
